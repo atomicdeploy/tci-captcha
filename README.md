@@ -47,7 +47,8 @@ metrics. Training-set self-checks alone never authorize export. See
 
 ## Build and run
 
-Go 1.25 or newer is required.
+Go 1.25.12 or newer is required. Earlier Go 1.25 patch releases contain
+standard-library vulnerabilities reachable through this module.
 
 ```powershell
 go test ./...

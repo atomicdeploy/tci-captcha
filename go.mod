@@ -1,6 +1,6 @@
 module github.com/atomicdeploy/tci-captcha
 
-go 1.25.0
+go 1.25.12
 
 require (
 	golang.org/x/net v0.57.0
